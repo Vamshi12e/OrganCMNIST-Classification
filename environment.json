@@ -1,0 +1,19 @@
+{
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "cpu": "x86_64",
+  "cpu_count": 2,
+  "cuda": "13.0",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "medmnist": "3.0.2",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "PyYAML": "6.0.4"
+  }
+}

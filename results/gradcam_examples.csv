@@ -1,0 +1,7 @@
+index,actual,predicted,confidence,correct,nonzero_cam
+2,liver,liver,0.9999932050704956,True,True
+3,kidney-left,kidney-left,0.9979064464569092,True,True
+4,liver,liver,0.9999984502792358,True,True
+0,pancreas,bladder,0.999729573726654,False,True
+1,femur-right,bladder,0.9829906225204468,False,True
+17,spleen,pancreas,0.5442678928375244,False,True

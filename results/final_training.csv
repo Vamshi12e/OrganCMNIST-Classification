@@ -1,0 +1,7 @@
+model,seed,lr,batch_size,best_val_f1,best_epoch,seconds,checkpoint
+cnn,42,0.001,128,0.9809204449940885,4,25.22015320400004,organcmnist_42_cnn.pth
+cnn,43,0.001,128,0.9799079280641337,5,24.305243611000037,organcmnist_43_cnn.pth
+resnet18_scratch,42,0.001,128,0.9511835918318169,4,31.16257188499992,organcmnist_42_resnet18_scratch.pth
+resnet18_scratch,43,0.001,128,0.9670629725613499,5,30.394839513999955,organcmnist_43_resnet18_scratch.pth
+resnet18_transfer,42,0.001,128,0.9710916196851773,1,29.825289224000016,organcmnist_42_resnet18_transfer.pth
+resnet18_transfer,43,0.001,128,0.9781396930212133,4,30.851277245000006,organcmnist_43_resnet18_transfer.pth

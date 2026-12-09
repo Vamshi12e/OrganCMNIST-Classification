@@ -1,0 +1,8 @@
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
+medmnist==3.0.2
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+PyYAML==6.0.4

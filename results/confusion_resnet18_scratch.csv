@@ -1,0 +1,12 @@
+,bladder,femur-left,femur-right,heart,kidney-left,kidney-right,liver,lung-left,lung-right,pancreas,spleen
+bladder,684,62,26,0,9,1,8,7,0,21,10
+femur-left,11,380,22,0,4,0,0,0,0,11,3
+femur-right,3,56,350,0,4,0,0,0,0,5,3
+heart,3,2,0,375,0,0,8,19,0,4,10
+kidney-left,11,38,6,1,589,17,2,24,4,10,25
+kidney-right,48,43,28,0,199,361,5,6,1,19,25
+liver,10,0,1,0,11,1,1795,6,1,9,1
+lung-left,0,4,0,0,0,0,0,542,0,0,3
+lung-right,0,0,0,0,0,0,5,0,552,0,0
+pancreas,68,3,0,2,22,3,22,2,0,609,19
+spleen,3,9,0,22,46,5,4,21,3,1,848

@@ -1,0 +1,12 @@
+class,train,val,test
+bladder,1148,191,828
+femur-left,619,102,431
+femur-right,595,96,421
+heart,600,202,421
+kidney-left,1088,132,727
+kidney-right,1170,157,735
+liver,2986,429,1835
+lung-left,1002,347,549
+lung-right,1022,352,557
+pancreas,1173,179,750
+spleen,1572,205,962
